@@ -1,0 +1,22 @@
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  background: #101216;
+}
+
+body {
+  overflow: hidden;
+}
+
+#terminal {
+  width: 100vw;
+  height: 100vh;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+.xterm {
+  height: 100%;
+}
