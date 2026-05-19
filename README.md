@@ -1,5 +1,7 @@
 # browser-terminal
 
+![screenshot](./Screenshot.png)
+
 A small Node server that exposes the [Codex CLI](https://github.com/openai/codex) (or any other command) inside a browser tab via [xterm.js](https://xtermjs.org/) and a WebSocket-backed PTY.
 
 Open `http://localhost:3000` and you get a full-screen terminal whose input/output is wired to a real `codex` process running on the host.
